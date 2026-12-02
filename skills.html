@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Skills | Logithavarshini S</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">LOGITHAVARSHINI S</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html" class="active">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle"
+                aria-label="Toggle dark and light mode">☀</button>
+
+    </header>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="page-section">
+
+        <div class="section-heading">
+            <p class="welcome">MY TECHNICAL & CREATIVE ABILITIES</p>
+            <h1>My <span>Skills</span></h1>
+            <p class="section-subtitle">
+                Skills I have learned and continue to improve.
+            </p>
+        </div>
+
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">🗄️</div>
+                <h2>SQL / DBMS</h2>
+                <p>Database management and SQL queries.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h2>Canva Designing</h2>
+                <p>Creative designs and visual content creation.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h2>C Programming</h2>
+                <p>Programming fundamentals and problem solving.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">☕</div>
+                <h2>Java</h2>
+                <p>Object-oriented programming concepts.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎬</div>
+                <h2>Video Editing</h2>
+                <p>Editing videos and creating engaging content.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📱</div>
+                <h2>Digital Marketing</h2>
+                <p>Learning digital promotion and online marketing.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Designed &amp; Developed by Logithavarshini S.</p>
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <button id="back-to-top" title="Back to Top"
+            aria-label="Back to top">↑</button>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+/* =========================
+   SKILLS PAGE
+========================= */
+
+.section-subtitle {
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skill-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+}
+
+.skill-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.skill-card h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
